@@ -1,5 +1,13 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Data-Usage-Mod&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Data-Usage-Mod banner" />
+
+
+## Screenshots
+
+![MuseAi token budget comic](assets/token-budget-comic.webp)
+
+![MuseAi verified-only comic](assets/verified-only-comic.webp)
+
 # MuseAi-Data-Usage-Mod
 > Token Usage Moderation — a small offline Python tool that checks token-usage pulls against approved daily token cuts.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
