@@ -9,6 +9,7 @@
 ![MuseAi verified-only comic](assets/verified-only-comic.webp)
 
 # MuseAi-Data-Usage-Mod
+![Token Usage Mod](assets/hero.svg)
 > Token Usage Moderation — a small offline Python tool that checks token-usage pulls against approved daily token cuts.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
