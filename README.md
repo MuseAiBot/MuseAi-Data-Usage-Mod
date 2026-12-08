@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Data-Usage-Mod&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Data-Usage-Mod banner" />
 
 
 ## Screenshots
@@ -16,6 +15,13 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
 ---
+
+
+## Diagrams
+
+![Four thresholds on one daily cut](images/threshold-ladder.png)
+![Only VERIFIED and MANUAL records count](images/verification-gate.png)
+![One evaluation, three inputs, one JSON answer](images/evaluation-flow.png)
 
 # Token Usage Moderation
 
