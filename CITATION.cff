@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Data-Usage-Mod, please cite it as below."
+type: software
+title: MuseAi-Data-Usage-Mod
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Token Usage Moderation — a small offline Python tool that checks token-usage pulls against approved daily token cuts."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Data-Usage-Mod"
+url: "https://museaibot.github.io/MuseAi-Data-Usage-Mod/"
+license: MIT
+keywords:
+  - cli
+  - cost-tracking
+  - css
+  - developer-tools
+  - moderation
+  - muse-ai
+  - museai
+  - museaiagent
